@@ -58,16 +58,30 @@ pytest tests/ -v
     {
       "check": "hedging_language",
       "fired": true,
-      "reason": "Found 4 distinct hedging/uncertainty phrase(s): might, possible, perhaps, likely."
+      "reason": "Found 5 distinct hedging/uncertainty phrase(s): might, possibly, may, could, uncertain."
     },
     {
       "check": "phantom_citations",
       "fired": true,
       "reason": "Contains 1 citation-like pattern(s) that cannot be verified inline: ['Smith et al. (2021)']."
     },
-    ...
+    {
+      "check": "overconfident_precision",
+      "fired": true,
+      "reason": "Contains 3 specific numerical claim(s) with no cited source: ['', '', 'billion']."
+    },
+    {
+      "check": "internal_contradiction",
+      "fired": true,
+      "reason": "Detected 2 potentially contradictory claim pair(s): [('is always', 'might'), ('proven', 'unproven')]."
+    },
+    {
+      "check": "unverifiable_urls",
+      "fired": true,
+      "reason": "Contains 1 URL(s) paired with 3 confident claim(s). URLs may be hallucinated and cannot be verified at inference time."
+    }
   ],
-  "summary": "3/5 checks fired."
+  "summary": "5/5 checks fired."
 }
 ```
 

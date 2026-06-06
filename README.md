@@ -46,7 +46,7 @@ pytest tests/ -v
 **Request**
 ```json
 {
-  "text": "According to Smith et al. (2021), it might be possible that..."
+  "text": "According to Smith et al. (2021), it might possibly improve outcomes by 47.3%, though results could be uncertain. Studies show proven results: https://fake-study.com. This is always effective yet may not work in some cases and is unproven in children. The increase affected 1,200,000 people and saved 2.5 billion dollars."
 }
 ```
 

@@ -24,13 +24,6 @@ uvicorn main:app --reload
 
 The API is now live at `http://localhost:8000`.
 
-### Run with Docker
-
-```bash
-docker build -t cos-checker .
-docker run -p 8000:8000 cos-checker
-```
-
 ### Run tests
 
 ```bash
@@ -181,7 +174,6 @@ cos_checker/
 ├── main.py           # FastAPI app and endpoint
 ├── checkers.py       # All five check implementations
 ├── requirements.txt
-├── Dockerfile
 └── tests/
     └── test_checkers.py
 ```
